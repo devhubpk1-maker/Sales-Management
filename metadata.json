@@ -1,0 +1,6 @@
+{
+  "name": "Deal Heaven",
+  "description": "Deal Heaven Chromebook resale sales, cashbook, resellers, and theme system",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
